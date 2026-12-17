@@ -4,7 +4,7 @@ Parallel Riemann sum integration in CUDA.
 
 ## What it does
 
-Riemann Swarm computes a **definite integral** of a function **f(x)**  
+Riemann  warm computes a **definite integral** of a function **f(x)**  
 between two bounds **a** and **b**.
 
 ## Roadmap  
@@ -21,6 +21,7 @@ between two bounds **a** and **b**.
 
 ## Study
 
+- [optimizing-math](https://siboehm.com/articles/22/CUDA-MMM)  
 - [approximating-areas](https://openstax.org/books/calculus-volume-1/pages/5-1-approximating-areas)
 - [cuda-guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)
 - [warp-primitives](https://developer.nvidia.com/blog/using-cuda-warp-level-primitives/)
